@@ -345,8 +345,8 @@ h2 {
   gap: 6px 12px;
   box-sizing: border-box;
   width: min(100%, 340px);
-  /* Reserve space for the arrow and label positioned below the card. */
-  margin: 16px auto 76px;
+  /* Reserve space for the click icon and label positioned below the card. */
+  margin: 16px auto 88px;
   padding: 12px 14px;
   border: 1px solid var(--section-border-color);
   border-radius: 14px;
@@ -357,14 +357,10 @@ h2 {
 .beyond-pointer {
   position: absolute;
   top: calc(100% + 8px);
-  left: calc(50% - 18px);
-  width: 36px;
-  height: 36px;
-  fill: none;
-  stroke: #e53935;
-  stroke-width: 6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  left: calc(50% - 22px);
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
   pointer-events: none;
   animation: beyond-pointer-nudge 1.8s ease-in-out infinite;
 }
@@ -376,11 +372,11 @@ h2 {
 
 .beyond-click-label {
   position: absolute;
-  top: calc(100% + 48px);
+  top: calc(100% + 58px);
   left: 0;
   width: 100%;
   color: #e53935;
-  font-size: calc(16px * var(--text-scale, 1));
+  font-size: calc(18px * var(--text-scale, 1));
   font-weight: 700;
   text-align: center;
 }
@@ -971,6 +967,10 @@ h2 {
   border-radius: 10px;
   color: var(--text-color);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.research-report-card {
+  display: block;
 }
 
 .project-card:hover,
